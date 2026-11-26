@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>Borealis Salon | Balayage, Hair Color &amp; Smoothing in Dilworth, Charlotte NC</title>
-<meta name="description" content="Borealis Salon in Dilworth, Charlotte: balayage, hair color, Brazilian Blowout and keratin by Aurora, Hair Color Specialist, in private suites filled with natural light. Rated 5.0 stars from 20 reviews. Call or text (704) 497-3323." />
+<title>Borealis Salon | Balayage, Brazilian Blowout, Keratin &amp; Olaplex in Dilworth, Charlotte NC</title>
+<meta name="description" content="Borealis Salon in Dilworth, Charlotte: balayage, Brazilian Blowout, keratin and Olaplex by Aurora, Hair Color Specialist, in a private suite filled with natural light. Call or text (704) 497 3323." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,500&family=Archivo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,7 +18,6 @@
   "telephone": "+1-704-497-3323",
   "email": "borealissalon@gmail.com",
   "address": { "@type": "PostalAddress", "streetAddress": "1317 Berkeley Ave", "addressLocality": "Charlotte", "addressRegion": "NC", "postalCode": "28204", "addressCountry": "US" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "20" },
   "sameAs": ["https://www.instagram.com/borealissalon"]
 }
 </script>
@@ -34,7 +33,6 @@
     --clay-soft:#F0DDCE;
     --mint:#DCE8DD;
     --line:#E2DCCF;
-    --gold-star:#C9932B;
     --nav-h:138px;
   }
   *{box-sizing:border-box}
@@ -63,69 +61,63 @@
   .topbar nav a.nav-book{color:var(--clay);font-weight:700}
   @media(max-width:380px){.topbar nav a{padding:9px 5px;font-size:10.5px;letter-spacing:.08em}.topbar-brand{font-size:23px}}
 
-  /* ── HERO · NOTICE — what she sells, one action, proof beside it ── */
-  .hero{background:var(--teal-deep);color:#F4F1E6;border-radius:0 0 56px 56px;padding:56px 0 10px;overflow:hidden}
-  .hero-place{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.38em;text-transform:uppercase;color:#E9B98A;border:1px solid rgba(233,185,138,.5);border-radius:999px;padding:8px 18px 8px 22px;margin:0 0 20px}
-  h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:clamp(38px,9.5vw,68px);line-height:1.04;margin:0 auto;max-width:760px;padding:0 20px;color:#FBF8EE}
-  h1 em{font-style:italic;font-weight:500;color:#E9B98A}
-  .hero-sub{max-width:540px;margin:18px auto 0;padding:0 22px;font-size:17px;font-weight:300;line-height:1.65;color:#D8DED2}
-  /* One clear action, with the proof sitting right beside it */
-  .hero-action{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin:28px auto 8px;padding:0 18px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.13em;font-size:14.5px;padding:16px 34px;min-height:56px;border-radius:999px;border:1.5px solid transparent;cursor:pointer}
   .btn-book{background:var(--clay);color:#fff}
   .btn-book:hover,.btn-book:focus-visible{background:#A85D31}
-  .btn-outline{background:transparent;color:var(--teal);border-color:var(--teal)}
-  .btn-outline:hover,.btn-outline:focus-visible{background:var(--mint)}
-  .proof{text-align:center;line-height:1.25}
-  .proof .stars{color:#E9B98A;font-size:21px;letter-spacing:3px;display:block;line-height:1}
-  .proof .count{font-size:13.5px;font-weight:600;color:#F4F1E6;display:block;margin-top:5px}
-  .proof .count b{font-size:16px}
-  /* Static centered banner — sits still in the middle, no scrolling ticker.
-     On phones a moving banner gets caught mid-scroll, so this one is fixed
-     in place, centered, and wraps cleanly instead of running off the edge. */
-  .static-banner{max-width:640px;margin:26px auto 0;padding:0 20px 36px;text-align:center}
-  .static-banner p{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:0;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#AFC2B2;font-weight:600;line-height:1.7;text-align:center}
-  .static-banner p::before,.static-banner p::after{content:"";width:34px;height:1px;background:rgba(233,185,138,.55);flex:0 0 auto}
-  .static-banner .sep{color:#E9B98A;letter-spacing:0}
-  @media(max-width:640px){.static-banner{padding:0 16px 32px}.static-banner p{letter-spacing:.16em;gap:8px}.static-banner p::before,.static-banner p::after{width:20px}}
-
-  /* ── QUESTION ── */
-  .question{padding:72px 0 8px}
   .kicker{color:var(--clay);font-weight:700;letter-spacing:.34em;font-size:11px;text-transform:uppercase;margin:0 0 14px;text-align:center}
-  h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:clamp(32px,7.5vw,52px);line-height:1.1;margin:0 auto 14px;color:var(--ink);max-width:720px;text-align:center}
-  h2 em{font-style:italic;font-weight:500;color:var(--clay)}
+  h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;font-size:clamp(32px,7.5vw,52px);line-height:1.22;margin:0 auto 14px;color:var(--ink);max-width:720px;text-align:center}
+  h2 em{font-style:italic;font-weight:500;color:var(--clay);font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0,"dlig" 0}
   .lede{color:var(--ink-soft);font-size:17px;font-weight:300;line-height:1.7;max-width:560px;margin:0 auto;text-align:center}
   .rule{width:54px;height:3px;background:var(--clay);border-radius:99px;margin:22px auto 0}
+  .cta-row{display:flex;justify-content:center;margin-top:30px;padding:0 16px}
 
-  /* ── REVEAL — the daylight answer, three numbered points ── */
-  .reveal{padding:44px 0 70px}
-  .points{display:grid;grid-template-columns:1fr;gap:14px;max-width:860px;margin:38px auto 0;text-align:center}
-  @media(min-width:820px){.points{grid-template-columns:repeat(3,1fr)}}
-  .point{background:var(--mist);border-radius:28px;padding:30px 22px 26px;text-align:center}
-  .point .num{font-family:"Bodoni Moda",serif;font-size:40px;font-weight:800;color:var(--clay);line-height:1;display:block}
-  .point h3{font-family:"Bodoni Moda",serif;font-size:22px;font-weight:700;margin:12px 0 8px;color:var(--teal)}
-  .point p{color:var(--ink-soft);font-weight:300;font-size:15.5px;line-height:1.65;margin:0}
-  /* ── SERVICES — stacked ledger rows, not cards ── */
-  .services{background:var(--mist);border-radius:56px;padding:70px 0;margin:0 10px}
-  .svc-list{max-width:760px;margin:40px auto 0;text-align:center}
-  .svc{padding:34px 10px 30px;border-top:1.5px solid var(--line)}
-  .svc:first-child{border-top:none;padding-top:6px}
-  .svc .n{font-size:11px;font-weight:700;letter-spacing:.3em;color:var(--clay);text-transform:uppercase;display:block;margin-top:16px}
-  .svc h3{font-family:"Bodoni Moda",serif;font-size:31px;font-weight:700;color:var(--teal);margin:6px 0 8px}
+  /* ── HOOK — the services themselves, set huge, one per line ── */
+  .hero{background:var(--teal-deep);color:#F4F1E6;border-radius:0 0 56px 56px;padding:54px 0 44px;overflow:hidden;text-align:center}
+  .hero-place{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.38em;text-transform:uppercase;color:#E9B98A;border:1px solid rgba(233,185,138,.5);border-radius:999px;padding:8px 18px 8px 22px;margin:0 0 26px}
+  h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:800;margin:0 auto;max-width:820px;padding:0 16px;color:#FBF8EE;text-transform:uppercase;line-height:1.02;text-align:center}
+  h1 .line{display:block;font-size:clamp(34px,8.6vw,64px);letter-spacing:.01em}
+  h1 .line em{font-style:italic;font-weight:500;text-transform:none;color:#E9B98A}
+  h1 .amp{color:var(--clay);font-weight:500}
+  .hero-sub{max-width:560px;margin:22px auto 0;padding:0 22px;font-size:17px;font-weight:300;line-height:1.65;color:#D8DED2;text-align:center}
+  .hero-action{display:flex;align-items:center;justify-content:center;margin:30px auto 4px;padding:0 18px}
+  .hero-note{max-width:640px;margin:24px auto 0;padding:0 20px;text-align:center}
+  .hero-note p{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:0;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#AFC2B2;font-weight:600;line-height:1.7;text-align:center}
+  .hero-note p::before,.hero-note p::after{content:"";width:34px;height:1px;background:rgba(233,185,138,.55);flex:0 0 auto}
+  @media(max-width:640px){.hero-note p{letter-spacing:.16em;gap:8px}.hero-note p::before,.hero-note p::after{width:20px}}
+
+  /* ── STORY — a letter from Aurora, one narrow centered column ── */
+  .story{padding:76px 0 70px}
+  .letter{max-width:620px;margin:34px auto 0;text-align:center}
+  .letter p{color:var(--ink-soft);font-weight:300;font-size:17.5px;line-height:1.8;margin:0 0 18px;text-align:center}
+  .letter p strong{color:var(--ink);font-weight:600}
+  .letter .open{font-family:"Bodoni Moda",serif;font-size:23px;font-weight:700;color:var(--teal);line-height:1.45}
+  .sig{font-family:"Bodoni Moda",serif;font-style:italic;font-size:25px;color:var(--teal);margin:10px 0 4px;text-align:center}
+  .sig-sub{font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--clay);margin:0;text-align:center}
+
+  /* ── OFFER — the stack, then the guarantee ── */
+  .offer{background:var(--mist);border-radius:56px;padding:70px 0;margin:0 10px}
+  .svc-list{max-width:760px;margin:42px auto 0;text-align:center}
+  .svc{padding:32px 10px 28px;border-top:1.5px solid var(--line)}
+  .svc:first-child{border-top:none;padding-top:4px}
+  .svc .n{font-size:11px;font-weight:700;letter-spacing:.3em;color:var(--clay);text-transform:uppercase;display:block}
+  .svc h3{font-family:"Bodoni Moda",serif;font-size:31px;font-weight:700;color:var(--teal);margin:8px 0 8px;text-align:center}
   .svc p{color:var(--ink-soft);font-weight:300;line-height:1.65;margin:0 auto;font-size:16px;max-width:480px}
-  .svc .book-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:.13em;font-size:13px;text-decoration:none;border-bottom:2px solid var(--clay);padding:10px 2px;min-height:44px}
-  .note{margin:26px auto 0;color:var(--ink-soft);font-weight:300;font-size:15px;max-width:520px;text-align:center}
-
-  /* ── CONNECT — Meet Aurora ── */
-  .connect{padding:76px 0}
-  .connect-copy{max-width:580px;margin:28px auto 0;text-align:center}
-  .connect-copy p{color:var(--ink-soft);font-weight:300;font-size:17px;line-height:1.7;margin:0 0 16px}
-  .connect-copy p strong{color:var(--ink);font-weight:600}
-  .sig{font-family:"Bodoni Moda",serif;font-style:italic;font-size:24px;color:var(--teal);margin:6px 0 24px}
-
+  .svc .book-link{display:inline-flex;align-items:center;gap:8px;margin-top:12px;color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:.13em;font-size:13px;text-decoration:none;border-bottom:2px solid var(--clay);padding:10px 2px;min-height:44px}
+  .includes{max-width:620px;margin:46px auto 0;text-align:center}
+  .includes h3{font-family:"Bodoni Moda",serif;font-size:26px;font-weight:700;color:var(--ink);margin:0 0 6px}
+  .inc{padding:16px 10px;border-top:1px solid var(--line)}
+  .inc:first-of-type{border-top:none}
+  .inc .t{display:block;font-weight:600;font-size:16.5px;color:var(--teal)}
+  .inc p{color:var(--ink-soft);font-weight:300;font-size:15px;line-height:1.6;margin:4px auto 0;max-width:460px}
+  .guarantee{max-width:620px;margin:48px auto 0;background:#fff;border:2px dashed var(--clay);border-radius:28px;padding:36px 26px 32px;text-align:center}
+  .guarantee .g-label{font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--clay);margin:0 0 12px}
+  .guarantee h3{font-family:"Bodoni Moda",serif;font-size:clamp(27px,6vw,34px);font-weight:700;color:var(--teal);margin:0 0 12px;line-height:1.15}
+  .guarantee h3 em{font-style:italic;font-weight:500;color:var(--clay)}
+  .guarantee p{color:var(--ink-soft);font-weight:300;font-size:16.5px;line-height:1.7;margin:0 auto;max-width:480px}
+  .guarantee p strong{color:var(--ink);font-weight:600}
 
   /* ── VISIT — one centered stack ── */
-  .visit{background:var(--teal);color:#EFF2E4;border-radius:56px;margin:0 10px;padding:70px 0}
+  .visit{background:var(--teal);color:#EFF2E4;border-radius:56px;margin:56px 10px 0;padding:70px 0}
   .visit .kicker{color:#E9B98A}
   .visit h2{color:#FBF8EE}
   .visit .lede{color:#C9D4C2}
@@ -134,14 +126,14 @@
   .visit-row:first-child{border-top:none}
   .visit-row .lbl{color:#E9B98A;font-weight:700;letter-spacing:.26em;text-transform:uppercase;font-size:11px;display:block}
   .visit-row .val,.visit-row a.val{display:block;color:#FBF8EE;font-weight:600;font-size:clamp(19px,5vw,24px);text-decoration:none;margin-top:9px;line-height:1.4;overflow-wrap:break-word}
-  .visit-row p{color:#C9D4C2;font-weight:300;font-size:15px;line-height:1.6;margin:7px 0 0}
+  .visit-row p{color:#C9D4C2;font-weight:300;font-size:15px;line-height:1.6;margin:7px auto 0;text-align:center}
   .visit-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px;padding:0 16px}
   .visit-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.11em;font-size:13.5px}
-  .va-call{background:var(--clay);color:#fff}
-  .va-text{background:transparent;color:#FBF8EE;border:1.5px solid rgba(251,248,238,.6)}
+  .va-book{background:var(--clay);color:#fff}
+  .va-call{background:transparent;color:#FBF8EE;border:1.5px solid rgba(251,248,238,.6)}
   .va-dir{background:#FBF8EE;color:var(--teal)}
 
-  /* ── INVITE · BOOKING ── */
+  /* ── BOOKING ── */
   .booking{padding:76px 0 84px}
   form{max-width:560px;margin:38px auto 0;text-align:center}
   .field{margin-bottom:18px;text-align:center}
@@ -169,17 +161,17 @@
   footer a{color:var(--teal);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--clay)}
   footer .fine{font-size:12.5px;color:#8A8F7E;margin-top:16px}
 
-  .back-to-top{position:fixed;right:16px;bottom:86px;z-index:90;width:52px;height:52px;min-height:52px;padding:0;border-radius:999px;background:var(--teal);color:#fff;border:1.5px solid #fff;box-shadow:0 8px 22px rgba(14,44,41,.35);font-size:21px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
+  .back-to-top{position:fixed;left:50%;transform:translateX(-50%);bottom:86px;z-index:90;width:52px;height:52px;min-height:52px;padding:0;border-radius:999px;background:var(--teal);color:#fff;border:1.5px solid #fff;box-shadow:0 8px 22px rgba(14,44,41,.35);font-size:21px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
   .back-to-top:active{background:var(--teal-deep)}
 
   /* sticky bottom bar: Call · Text · Book */
-  .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:grid;grid-template-columns:1fr 1fr 1.2fr;background:#fff;border-top:2px solid var(--ink)}
-  .stickybar a{display:flex;align-items:center;justify-content:center;min-height:60px;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:14px;text-align:center}
+  .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;justify-content:center;align-items:stretch;background:#fff;border-top:2px solid var(--ink)}
+  .stickybar a{display:flex;align-items:center;justify-content:center;min-height:60px;padding:0 18px;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:14px;text-align:center}
   .stickybar .call{color:var(--teal)}
   .stickybar .text{color:var(--teal);border-left:1px solid var(--line)}
-  .stickybar .book{background:var(--clay);color:#fff}
+  .stickybar .book{background:var(--clay);color:#fff;padding:0 24px}
   @media(min-width:900px){.stickybar{display:none}footer{padding-bottom:44px}.back-to-top{bottom:24px}}
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gal img{transition:none}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -188,78 +180,63 @@
   <a class="topbar-brand" href="#top" aria-label="Borealis Salon, back to top">Borealis<span>.</span></a>
   <p class="topbar-sub">Salon · Dilworth</p>
   <div class="topbar-contact">
-    <a class="tc-call" href="tel:+17044973323" aria-label="Call Borealis Salon at (704) 497-3323">Call (704) 497-3323</a>
-    <a class="tc-text" href="sms:+17044973323" aria-label="Text Borealis Salon at (704) 497-3323">Text Us</a>
+    <a class="tc-call" href="tel:+17044973323" aria-label="Call Borealis Salon at (704) 497 3323">Call (704) 497 3323</a>
+    <a class="tc-text" href="sms:+17044973323" aria-label="Text Borealis Salon at (704) 497 3323">Text Us</a>
   </div>
   <nav aria-label="Main navigation">
-    <a href="#services">Services</a>
-    <a href="#about">Aurora</a>
+    <a href="#story">Story</a>
+    <a href="#offer">Offer</a>
     <a href="#visit">Visit</a>
     <a class="nav-book" href="#book">Book Now</a>
   </nav>
 </header>
 
-<!-- NOTICE · HERO — what she sells, one action, proof beside the button -->
+<!-- HOOK — what she sells, said big, in the first screen -->
 <header class="hero">
   <div class="wrap">
     <p class="hero-place">Dilworth · Charlotte, NC</p>
-    <h1>Balayage, color &amp; smoothing, <em>done one guest at a time</em></h1>
-    <p class="hero-sub">Borealis is a boutique house turned salon, and the work shows it: luminous color, Brazilian Blowout and keratin, created by a Hair Color Specialist in a private suite filled with natural light.</p>
+    <h1>
+      <span class="line">Balayage</span>
+      <span class="line">Brazilian Blowout</span>
+      <span class="line">Keratin</span>
+      <span class="line"><span class="amp">&amp;</span> <em>Olaplex</em></span>
+    </h1>
+    <p class="hero-sub">All of it done one guest at a time, by Aurora, a Hair Color Specialist, in a private suite inside a boutique house turned salon, with your color made in real natural light.</p>
     <div class="hero-action">
       <a class="btn btn-book" href="#book">Book Your Appointment</a>
-      <div class="proof" role="img" aria-label="Rated 5.0 out of 5 stars from 20 reviews">
-        <span class="stars" aria-hidden="true">★★★★★</span>
-        <span class="count"><b>5.0</b> · from 20 reviews</span>
-      </div>
     </div>
-    <div class="static-banner">
-      <p>Balayage <span class="sep" aria-hidden="true">·</span> Brazilian Blowout <span class="sep" aria-hidden="true">·</span> Keratin <span class="sep" aria-hidden="true">·</span> Color</p>
+    <div class="hero-note">
+      <p>One guest at a time · By appointment</p>
     </div>
   </div>
 </header>
 
-<!-- QUESTION -->
-<section class="question">
+<!-- STORY — the reason why, told as a letter from Aurora -->
+<section class="story" id="story">
   <div class="wrap">
-    <p class="kicker">The Question</p>
+    <p class="kicker">The Story</p>
     <h2>Why does color look perfect in the salon, <em>and different at home?</em></h2>
-    <p class="lede">Most color is mixed and judged under flat salon lighting, in a crowded room, on a stylist's schedule. Then you step into real daylight and see a different head of hair.</p>
-    <div class="rule" aria-hidden="true"></div>
-  </div>
-</section>
-
-<!-- REVEAL -->
-<section class="reveal">
-  <div class="wrap">
-    <p class="kicker">The Borealis Difference</p>
-    <h2>Your color is made in <em>the light you actually live in</em></h2>
-    <p class="lede">That is the whole idea behind Borealis. A quiet house in Dilworth, a suite of your own, and windows doing the honest work.</p>
-    <div class="points">
-      <div class="point">
-        <span class="num">01</span>
-        <h3>True Natural Light</h3>
-        <p>Windows in every suite, so your tone is crafted and judged in real daylight, not under a ceiling panel.</p>
-      </div>
-      <div class="point">
-        <span class="num">02</span>
-        <h3>One Guest at a Time</h3>
-        <p>No crowded floor and no double booking. Aurora is with you from consultation to finish.</p>
-      </div>
-      <div class="point">
-        <span class="num">03</span>
-        <h3>Color That Grows Out Soft</h3>
-        <p>Hand painted dimension built to melt from root to end, so it still looks intentional weeks later.</p>
-      </div>
+    <div class="letter">
+      <p class="open">Because most color is judged under the wrong light.</p>
+      <p>Most color is mixed and judged under flat salon lighting, in a crowded room, on a stylist schedule. Then you step into real daylight and see a different head of hair. That gap is the whole reason Borealis exists.</p>
+      <p><strong>Aurora is the owner of Borealis Salon and a Hair Color Specialist.</strong> She works in a quiet house in Dilworth, in a suite of your own, where the windows do the honest work. Your tone is crafted and judged in the light you actually live in, so what you see in her mirror is what you see in yours.</p>
+      <p>There is no crowded floor here and no rush. No double booking, no hand offs. Aurora is with you from the first conversation about your hair to the final look, and every appointment begins with a consultation and her eye for tone, dimension and the way light moves through hair.</p>
+      <p class="sig">Aurora.</p>
+      <p class="sig-sub">Owner · Borealis Salon</p>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-book" href="#book">Book Your Appointment</a>
     </div>
   </div>
 </section>
 
-<!-- SERVICES -->
-<section class="services" id="services">
+<!-- OFFER — the stack, the guarantee, the call to action -->
+<section class="offer" id="offer">
   <div class="wrap">
-    <p class="kicker">What She Sells</p>
-    <h2>Four specialties, <em>nothing else</em></h2>
-    <p class="lede">Every service begins with a consultation with Aurora. Pricing is confirmed at booking, based on your hair and the look you choose.</p>
+    <p class="kicker">The Offer</p>
+    <h2>Here is exactly <em>what you get</em></h2>
+    <p class="lede">Four specialties, and nothing else. Pick yours, and everything below comes with it. Pricing is confirmed at booking, based on your hair and the look you choose.</p>
+
     <div class="svc-list">
       <article class="svc">
         <span class="n">Signature</span>
@@ -270,7 +247,7 @@
       <article class="svc">
         <span class="n">Smoothing</span>
         <h3>Brazilian Blowout</h3>
-        <p>A professional smoothing treatment that leaves hair sleek, glossy and effortless to style, with movement that lasts well beyond the salon.</p>
+        <p>A professional smoothing treatment that leaves hair sleek, glossy and easy to style, with movement that lasts well beyond the salon.</p>
         <a class="book-link" href="#book" data-service="Brazilian Blowout">Book Brazilian Blowout <span aria-hidden="true">→</span></a>
       </article>
       <article class="svc">
@@ -280,25 +257,41 @@
         <a class="book-link" href="#book" data-service="Keratin">Book Keratin <span aria-hidden="true">→</span></a>
       </article>
       <article class="svc">
-        <span class="n">Full Spectrum</span>
-        <h3>Color</h3>
-        <p>Rich, luminous color tailored to your skin tone, from a soft gloss refresh to a complete transformation in blonde, brunette or copper.</p>
-        <a class="book-link" href="#book" data-service="Color">Book Color <span aria-hidden="true">→</span></a>
+        <span class="n">Bond Building</span>
+        <h3>Olaplex</h3>
+        <p>A bond building treatment worked into your service to help keep hair feeling strong and cared for through color and lightening.</p>
+        <a class="book-link" href="#book" data-service="Olaplex">Book Olaplex <span aria-hidden="true">→</span></a>
       </article>
     </div>
-  </div>
-</section>
 
-<!-- CONNECT · MEET AURORA -->
-<section class="connect" id="about">
-  <div class="wrap">
-    <p class="kicker">Meet Aurora</p>
-    <h2>The specialist behind <em>every chair</em></h2>
-    <div class="connect-copy">
-      <p><strong>Aurora is the owner of Borealis Salon and a Hair Color Specialist.</strong> Every appointment begins with her eye for tone, dimension and the way light moves through hair.</p>
-      <p>There is no crowded floor and no rush here. Just a quiet, private suite, a window full of daylight, and color created entirely around you.</p>
-      <p class="sig">— Aurora, Borealis Salon</p>
-      <a class="btn btn-book" href="#book">Book With Aurora</a>
+    <div class="includes">
+      <h3>Every appointment includes</h3>
+      <div class="inc">
+        <span class="t">A consultation with Aurora</span>
+        <p>Every service begins with a conversation about your hair and the look you want.</p>
+      </div>
+      <div class="inc">
+        <span class="t">A private suite of your own</span>
+        <p>One guest at a time. No crowded floor, no double booking, no rush.</p>
+      </div>
+      <div class="inc">
+        <span class="t">Color judged in true natural light</span>
+        <p>Your tone is crafted and checked in real daylight, the light you live in every day.</p>
+      </div>
+      <div class="inc">
+        <span class="t">Pricing confirmed at booking</span>
+        <p>Your price is confirmed when you book, based on your hair and the look you choose.</p>
+      </div>
+    </div>
+
+    <div class="guarantee">
+      <p class="g-label">The Guarantee</p>
+      <h3>The Mirror <em>Guarantee</em></h3>
+      <p>Before you leave, look in the mirror. <strong>If you do not love what you see, Aurora will rework it until you do, or your next visit is on us.</strong> That is the deal, in plain words. You should walk out loving your hair, and if you do not, she makes it right.</p>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-book" href="#book">Book Your Appointment</a>
     </div>
   </div>
 </section>
@@ -322,19 +315,20 @@
       </div>
       <div class="visit-row">
         <span class="lbl">Reach Us</span>
-        <a class="val" href="tel:+17044973323">(704) 497-3323</a>
+        <a class="val" href="tel:+17044973323">(704) 497 3323</a>
         <a class="val" href="mailto:borealissalon@gmail.com" style="font-size:clamp(15.5px,4.4vw,19px)">borealissalon@gmail.com</a>
       </div>
     </div>
     <div class="visit-actions">
+      <a class="va-book" href="#book">Book Your Appointment</a>
       <a class="va-call" href="tel:+17044973323">Call</a>
-      <a class="va-text" href="sms:+17044973323">Text Us</a>
+      <a class="va-call" href="sms:+17044973323">Text Us</a>
       <a class="va-dir" href="https://www.google.com/maps/search/?api=1&amp;query=1317+Berkeley+Ave+Charlotte+NC+28204" target="_blank" rel="noopener">Get Directions</a>
     </div>
   </div>
 </section>
 
-<!-- INVITE · BOOKING -->
+<!-- BOOKING -->
 <section class="booking" id="book">
   <div class="wrap">
     <p class="kicker">Your Invitation</p>
@@ -348,7 +342,7 @@
       </div>
       <div class="field">
         <label for="f-phone">Your Phone</label>
-        <input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(704) 555-0123" />
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(704) 555 0123" />
       </div>
       <div class="field">
         <label for="f-service">Service</label>
@@ -357,7 +351,7 @@
           <option>Balayage</option>
           <option>Brazilian Blowout</option>
           <option>Keratin</option>
-          <option>Color</option>
+          <option>Olaplex</option>
           <option>Not sure yet, help me decide</option>
         </select>
       </div>
@@ -372,9 +366,9 @@
         </div>
       </div>
       <button class="btn submit" type="submit">Text My Booking Request</button>
-      <p class="form-note" id="formNote">Submitting opens your messaging app with your request addressed to (704) 497-3323. Just press send there.</p>
+      <p class="form-note" id="formNote">Submitting opens your messaging app with your request addressed to (704) 497 3323. Just press send there.</p>
       <div class="alt-actions">
-        <a href="tel:+17044973323">Call (704) 497-3323</a>
+        <a href="tel:+17044973323">Call (704) 497 3323</a>
         <a href="sms:+17044973323">Text the Salon</a>
       </div>
     </form>
@@ -382,7 +376,7 @@
     <div class="confirm" id="confirmBox" role="status">
       <h3>One more tap</h3>
       <p>Your messaging app should have opened with your booking request ready for Borealis Salon. Press send there and Aurora will confirm your appointment. If it did not open, call or text the salon and we will book you right away.</p>
-      <a class="btn btn-book" href="sms:+17044973323">Text (704) 497-3323</a>
+      <a class="btn btn-book" href="sms:+17044973323">Text (704) 497 3323</a>
     </div>
   </div>
 </section>
@@ -390,7 +384,7 @@
 <footer>
   <div class="fbrand">Borealis<span>.</span></div>
   <p style="margin-top:12px">Borealis Salon · 1317 Berkeley Ave, Charlotte, NC 28204<br />
-  <a href="tel:+17044973323">(704) 497-3323</a> · <a href="sms:+17044973323">Text us</a> · <a href="mailto:borealissalon@gmail.com">borealissalon@gmail.com</a><br />
+  <a href="tel:+17044973323">(704) 497 3323</a> · <a href="sms:+17044973323">Text us</a> · <a href="mailto:borealissalon@gmail.com">borealissalon@gmail.com</a><br />
   Instagram <a href="https://www.instagram.com/borealissalon" target="_blank" rel="noopener">@borealissalon</a> · <a href="https://borealis-salon.com" target="_blank" rel="noopener">borealis-salon.com</a></p>
   <p class="fine">Copyright 2026 Borealis Salon. All rights reserved.</p>
 </footer>
